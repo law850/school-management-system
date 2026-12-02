@@ -13,11 +13,12 @@ A powerful, full-stack, enterprise-grade School Management System. This applicat
 Experience the application live in your browser!
 
 - **Frontend (Vercel):** [https://school-management-system-nine-gray.vercel.app](https://school-management-system-nine-gray.vercel.app)
-- **Backend API (Render):** [https://school-management-system-wpb9.onrender.com/api/](https://school-management-system-wpb9.onrender.com/api/)
 
 **Test Credentials:**
 - **Username:** `Law12`
 - **Password:** `law123`
+- **Username:** `Lawrence`
+- **Username:** `12345`
 
 
 
